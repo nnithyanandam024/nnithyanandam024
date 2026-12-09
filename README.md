@@ -83,25 +83,36 @@
 <!-- CERTIFICATIONS -->
 <!-- ======================================== -->
 
-<h2 align="center">CERTIFICATIONS & ACHIEVEMENTS</h2>
+<h2 align="center">CERTIFICATIONS</h2>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ORACLE-Java%20SE%2017%20Professional-F80000?style=for-the-badge&logo=oracle&logoColor=white"
-       alt="Oracle Java SE 17"/>
-</p>
+<details>
+  <summary><b>Oracle Certified Professional – Java SE 17 Developer</b></summary>
+  <p>
+    Professional Java certification<br/>
+    Exam: 1Z0-829<br/>
+    Issued by: Oracle
+  </p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/HACK--AI--THON-3rd%20Place-6D5AE6?style=for-the-badge"/>
-</p>
+<details>
+  <summary><b>Microsoft Azure</b></summary>
+  <p>Cloud computing course certificate.</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/MICROSOFT-Elevate%20AICTE-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-</p>
+<details>
+  <summary><b>Cloud Administration & Engineering</b></summary>
+  <p>Cloud infrastructure and administration course certificate.</p>
+</details>
 
-<p align="center">
-  <b>Additional Learning</b><br/>
-  Microsoft Power BI Data Analyst Learning Path
-</p>
+<details>
+  <summary><b>Full Stack Development – Udemy</b></summary>
+  <p>Full-stack web development course certificate.</p>
+</details>
+
+<details>
+  <summary><b>JavaScript – Infosys Springboard</b></summary>
+  <p>JavaScript programming course certificate.</p>
+</details>
 
 ---
 
