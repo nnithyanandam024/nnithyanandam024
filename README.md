@@ -4,9 +4,11 @@
 <!-- ======================================== -->
 
 <p align="center">
-  <img src="./nithyanandam_pixel_gaming_header.png"
-       width="100%"
-       alt="Nithyanandam - Software Developer"/>
+  <img
+    src="https://raw.githubusercontent.com/nnithyanandam024/nnithyanandam024/main/chibi-header.png"
+    width="100%"
+    alt="Nithyanandam - Developer Header"
+  />
 </p>
 
 <!-- ======================================== -->
