@@ -116,15 +116,13 @@
 
 ---
 
-<!-- ======================================== -->
 <!-- CONNECT -->
-<!-- ======================================== -->
 
 <h2 align="center">CONNECT WITH ME</h2>
 
 <p align="center">
-  <a href="https://github.com/nnithyanandam024">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <a href="https://www.linkedin.com/in/nnithyanandam024">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.credly.com/users/nithyanandam-n.2b721f1b">
     <img src="https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white"/>
