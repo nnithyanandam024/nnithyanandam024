@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/nnithyanandam024/nnithyanandam024/main/chibi-header.png"
+    src="https://raw.githubusercontent.com/nnithyanandam024/nnithyanandam024/main/a_black_and_white_pencil_sketch_hand_drawn_line.png"
     width="100%"
     alt="Nithyanandam - Developer Header"
   />
@@ -44,35 +44,38 @@
 
 <h2 align="center">TECHNICAL SKILLS</h2>
 
-<h3 align="center">Programming Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,js,python,kotlin"/>
-</p>
-
-<h3 align="center">Frontend Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,html,css,tailwind"/>
-</p>
-
-<h3 align="center">Backend Development</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi"/>
-</p>
-
-<h3 align="center">Databases & Cloud</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,azure"/>
-</p>
-
-<h3 align="center">Development Tools</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,androidstudio"/>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <h3>Java & Programming</h3>
+      <img src="https://skillicons.dev/icons?i=java,js,python,kotlin"/>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <h3>Full-Stack Development</h3>
+      <img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <h3>Mobile Development</h3>
+      <img src="https://skillicons.dev/icons?i=react,flutter,kotlin,androidstudio"/>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <h3>Databases</h3>
+      <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="middle">
+      <h3>Cloud & DevOps</h3>
+      <img src="https://skillicons.dev/icons?i=azure,docker"/>
+    </td>
+    <td align="center" width="50%" valign="middle">
+      <h3>Development Tools</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,figma"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
