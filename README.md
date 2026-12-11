@@ -5,7 +5,7 @@
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/nnithyanandam024/nnithyanandam024/main/a_black_and_white_pencil_sketch_hand_drawn_line.png"
+    src="https://raw.githubusercontent.com/nnithyanandam024/nnithyanandam024/main/header.png"
     width="100%"
     alt="Nithyanandam - Developer Header"
   />
